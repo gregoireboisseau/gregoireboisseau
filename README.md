@@ -62,9 +62,8 @@ Noté 5 étoiles sur Google : [voir tous les avis](https://share.google/zQFYokA7
 
 Des réponses claires, sans jargon, aux questions que se posent artisans, TPE et associations sur leur site internet.
 
-<!-- BLOG-POST-LIST:START -->
-- [Un site internet pour un artisan : ce qu'il doit montrer pour décrocher des chantiers](https://gregoireboisseau.fr/guides/site-internet-artisan/)
-- [Préparer son projet de site internet : ce qu'il faut réunir avant de commencer](https://gregoireboisseau.fr/guides/preparer-son-projet-de-site/)
+<!-- BLOG-POST-LIST:START -->- [Un site internet pour un artisan : ce qu&#39;il doit montrer pour décrocher des chantiers](https://gregoireboisseau.fr/guides/site-internet-artisan/)
+- [Préparer son projet de site internet : ce qu&#39;il faut réunir avant de commencer](https://gregoireboisseau.fr/guides/preparer-son-projet-de-site/)
 - [Un site internet pour un restaurant : les points à ne pas rater](https://gregoireboisseau.fr/guides/site-internet-restaurant/)
 - [Obtenir des avis Google : demander au bon moment, et bien répondre](https://gregoireboisseau.fr/guides/obtenir-des-avis-google/)
 <!-- BLOG-POST-LIST:END -->
