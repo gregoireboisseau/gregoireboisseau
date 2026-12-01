@@ -8,7 +8,7 @@
 Développeur web freelance et formateur basé en Bourgogne-Franche-Comté.
 Je conçois des sites et des applications sur mesure qui font gagner des clients et du temps : plus de 70 projets depuis 2016.
 
-**Un projet ?** [Écrivez-moi](https://gregoireboisseau.fr/contact).
+**Disponible actuellement pour de nouveaux projets.** [Écrivez-moi](https://gregoireboisseau.fr/contact).
 
 ---
 
@@ -44,6 +44,35 @@ Tous les projets sont sur [mon portfolio](https://gregoireboisseau.fr/portfolio)
 
 ---
 
+## Ce qu'en disent mes clients
+
+> « Avant, sans site, mon entreprise était invisible. Grâce à son travail, j'ai déjà reçu des dizaines de commandes. Je suis ravie du résultat ! »
+>
+> **Cécilia D.**, Amapola, artisane créatrice et papetière
+
+> « Grégoire a su nous livrer une application pour la facturation et la gestion des rapports de notre entreprise, nous sommes pleinement satisfaits ! »
+>
+> **Pierre-Yves B.**, ASCOP, maintenance d'ascenseurs et d'automatismes
+
+Noté 5 étoiles sur Google : [voir tous les avis](https://share.google/zQFYokA7bPUN3kTQL).
+
+---
+
+## Derniers guides
+
+Des réponses claires, sans jargon, aux questions que se posent artisans, TPE et associations sur leur site internet.
+
+<!-- BLOG-POST-LIST:START -->
+- [Un site internet pour un artisan : ce qu'il doit montrer pour décrocher des chantiers](https://gregoireboisseau.fr/guides/site-internet-artisan/)
+- [Préparer son projet de site internet : ce qu'il faut réunir avant de commencer](https://gregoireboisseau.fr/guides/preparer-son-projet-de-site/)
+- [Un site internet pour un restaurant : les points à ne pas rater](https://gregoireboisseau.fr/guides/site-internet-restaurant/)
+- [Obtenir des avis Google : demander au bon moment, et bien répondre](https://gregoireboisseau.fr/guides/obtenir-des-avis-google/)
+<!-- BLOG-POST-LIST:END -->
+
+Tous les guides sont sur [gregoireboisseau.fr/guides](https://gregoireboisseau.fr/guides/).
+
+---
+
 ## Formation et transmission
 
 - **Acadomia** : enseignant (actuellement).
@@ -76,6 +105,7 @@ Tous les projets sont sur [mon portfolio](https://gregoireboisseau.fr/portfolio)
 
 - [Site web : gregoireboisseau.fr](https://gregoireboisseau.fr/)
 - [Formulaire de contact](https://gregoireboisseau.fr/contact)
+- [Newsletter](https://tally.so/r/7RqK5P)
 - [LinkedIn : Grégoire Boisseau](https://www.linkedin.com/in/boisseaugregoire/)
 - [Instagram : @gregoireboisseau](https://www.instagram.com/gregoireboisseau/)
 - [YouTube : @gregoireboisseau](https://www.youtube.com/@gregoireboisseau)
