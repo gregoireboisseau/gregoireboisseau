@@ -17,7 +17,8 @@ jobs:
         with:
           feed_list: "https://gregoireboisseau.fr/guides/rss.xml"
           max_post_count: 4
-          template: "- [$title]($url)$newline"
+          template: "$newline- [$title]($url)"
+          disable_html_encoding: true
           commit_message: "README : mise à jour des derniers guides"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
